@@ -12,7 +12,7 @@ const App = () => {
       {
         path: "/lib/webviewer",
         enableOfficeEditing: true,
-        licenseKey: "",
+        licenseKey: import.meta.env.VITE_API_KEY,
       },
       viewerRef.current
     ).then((instance) => {
